@@ -1,3 +1,5 @@
+**[Interaktive Designstudie öffnen →](https://ramazigalustian.github.io/fahrschule-andreas-guenther-design/)** · Desktop und Mobil
+
 ![Fahrschule Andreas Günther – Roter Ausbildungswagen der Fahrschule](cover.png)
 
 # Welche Führerscheinklasse passt zu mir?
@@ -22,6 +24,6 @@ Auf dem Desktop stehen neun Karten in einem Raster. Auf dem Smartphone wird dara
 
 ## Über diese Vorschau
 
-Die Abbildungen zeigen die Oberfläche der Designstudie. Die Fahrzeugaufnahmen stammen aus dem Bildbestand der Fahrschule. Dieses Portfolio enthält ausschließlich die Projektbeschreibung und Ansichten des Designs.
+Die Abbildungen zeigen die Oberfläche der Designstudie. Die Fahrzeugaufnahmen stammen aus dem Bildbestand der Fahrschule. Die interaktive Vorschau auf GitHub Pages verwendet verknüpfte Bildschirmaufnahmen. Der Quellcode der Fahrschulwebsite bleibt privat.
 
 © RG Digital Studio · Für eine Weiterverwendung der Gestaltung oder Fotos bitte vorab anfragen.
